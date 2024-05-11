@@ -10,9 +10,9 @@ import io.cucumber.junit.CucumberOptions;
 
 		features = "src/test/resources/features/", glue = "com.neotech.steps",
 
-		dryRun = false, monochrome = false,
+		dryRun = false, monochrome = true,
 
-		tags = "@personalDetails", // Add your tag here to run your test ! "Eaample-----> @smoke"
+		tags = "  @usingDataTable", // Add your tag here to run your test ! "Eaample-----> @smoke"
 
 		plugin = {
 				// Prints the run Gherkin scenario(s) steps to the console
