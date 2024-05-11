@@ -3,6 +3,7 @@ package com.neotech.testbase;
 import com.neotech.pages.AddEmployeePageElements;
 import com.neotech.pages.ContactDetailsPageElements;
 import com.neotech.pages.DashboardPageElements;
+import com.neotech.pages.EmergencyContactsPageElements;
 import com.neotech.pages.EmployeeListPageElements;
 import com.neotech.pages.LoginPageElements;
 import com.neotech.pages.PersonalDetailsPageElements;
@@ -13,7 +14,12 @@ public class PageInitializer extends BaseClass {
 	public static AddEmployeePageElements addEmployeePage;
 	public static PersonalDetailsPageElements personalDetailsPage;
 	public static EmployeeListPageElements employeeListPage;
+
 	public static ContactDetailsPageElements contactDetailsPage;
+
+	public static EmergencyContactsPageElements emergencyContactsPage;
+	
+
 	
 	public static void initialize()
 	{
@@ -23,7 +29,10 @@ public class PageInitializer extends BaseClass {
 		 addEmployeePage = new AddEmployeePageElements();
 		 personalDetailsPage = new PersonalDetailsPageElements();
 		 employeeListPage = new EmployeeListPageElements();
+
 		 contactDetailsPage = new ContactDetailsPageElements();
+
+		 emergencyContactsPage = new EmergencyContactsPageElements();
 		
 	}
 	

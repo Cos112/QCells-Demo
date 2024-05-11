@@ -67,6 +67,17 @@ public class PersonalDetailsPageElements {
 	
 	@FindBy (xpath ="//form[@id='pimPersonalDetailsForm']//button[@type='submit']")
 	public WebElement detailsSaveBtn;
+	
+	//////
+	
+	@FindBy(id = "top-menu-trigger")
+	public WebElement topMoreBtn;
+	
+	@FindBy(xpath = "//li[@class='pim-tab-more-link']//span[2]")
+	public List<WebElement> topNavMoreOptions;
+	
+	
+	
 
 	
 	
