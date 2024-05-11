@@ -30,7 +30,8 @@ public class EmployeeListPageElements {
 	@FindBy(xpath = "//table[@id='employeeListTable']//td[contains(text(), 'Berke  Celik ')]" )
 	public WebElement searchforEmpName; //This WebElement specifically looking for Berke's Name
 	
-
+    @FindBy(xpath= "//*[@id=\"employeeListTable\"]/tbody/tr[2]/td[3]")
+    public WebElement employeeOdis;
 	
 	public EmployeeListPageElements()
 	{
