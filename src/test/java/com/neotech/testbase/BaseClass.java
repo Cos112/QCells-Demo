@@ -12,10 +12,14 @@ import com.neotech.utils.Constants;
 public class BaseClass {
 
 	public static WebDriver driver;
-
+	
+ 
 	public static void setUp() {
+		
 		ConfigsReader.readProperties(Constants.CONFIGURATION_FILEPATH);
+
 		String browser = ConfigsReader.getProperty("browser");
+		// System.out.println(browser);
 
 		switch (browser.toLowerCase()) {
 		case "chrome":
@@ -31,13 +35,17 @@ public class BaseClass {
 		default:
 			break;
 		}
+		
+	//	Thread.sleep(2000);
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(Constants.IMPLICIT_WAIT_TIME));
 		driver.manage().window().maximize();
 		String website = ConfigsReader.getProperty("url");
 		driver.get(website);
-
+		
+		
+		PageInitializer.initialize();
 	}
-
+	
 	public static void tearDown() {
 		if (driver != null) {
 			driver.quit();

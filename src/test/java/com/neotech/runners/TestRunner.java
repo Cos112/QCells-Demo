@@ -12,7 +12,7 @@ import io.cucumber.junit.CucumberOptions;
 
 		dryRun = false, monochrome = false,
 
-		tags = "@usingDataTable", // Add your tag here to run your test ! "Eaample-----> @smoke"
+		tags = "@personalDetails", // Add your tag here to run your test ! "Eaample-----> @smoke"
 
 		plugin = {
 				// Prints the run Gherkin scenario(s) steps to the console
