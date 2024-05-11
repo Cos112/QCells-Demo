@@ -1,5 +1,7 @@
 package com.neotech.pages;
 
+import java.util.List;
+
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
@@ -15,6 +17,15 @@ public class EmployeeListPageElements {
 	@FindBy(id = "quick_search_icon")
 	public WebElement searchIcon;
 	
+	@FindBy(xpath="//table/tbody/tr")
+	public List<WebElement> rows;
+	
+	@FindBy(xpath ="//input[@class='select-dropdown']")
+	public WebElement rowNumber;
+	
+	//this xpath might be wrong ,still working on it -Oya
+	@FindBy(xpath= "//table[@id='employeeListTable']/thead/tr/th")
+	public List<WebElement> columns;
 	
 	public EmployeeListPageElements()
 	{
