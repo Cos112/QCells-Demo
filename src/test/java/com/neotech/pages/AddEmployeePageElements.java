@@ -26,6 +26,8 @@ public class AddEmployeePageElements {
 	@FindBy(id = "location")
 	public WebElement location;
 	
+	@FindBy(xpath = "//div[@class='filter-option-inner-inner']")
+	public WebElement location2;
 	
 	@FindBy(id = "hasLoginDetails")
 	public WebElement loginDetailsToggle;
