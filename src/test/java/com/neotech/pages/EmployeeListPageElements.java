@@ -26,6 +26,11 @@ public class EmployeeListPageElements {
 	//this xpath might be wrong ,still working on it -Oya
 	@FindBy(xpath= "//table[@id='employeeListTable']/thead/tr/th")
 	public List<WebElement> columns;
+
+	@FindBy(xpath = "//table[@id='employeeListTable']//td[contains(text(), 'Berke  Celik ')]" )
+	public WebElement searchforEmpName; //This WebElement specifically looking for Berke's Name
+	
+
 	
 	public EmployeeListPageElements()
 	{

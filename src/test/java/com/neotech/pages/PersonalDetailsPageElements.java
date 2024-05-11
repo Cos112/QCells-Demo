@@ -68,6 +68,49 @@ public class PersonalDetailsPageElements {
 	@FindBy (xpath ="//form[@id='pimPersonalDetailsForm']//button[@type='submit']")
 	public WebElement detailsSaveBtn;
 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	@FindBy (id = "top-menu-trigger")
+	public WebElement moreDD;
+	
+	@FindBy (xpath = "//a[@class='truncate pim_employees_profile_contact_details']")
+	public WebElement contactDetailsPage;
+	
 	public PersonalDetailsPageElements() {
 		PageFactory.initElements(BaseClass.driver, this);
 	}
