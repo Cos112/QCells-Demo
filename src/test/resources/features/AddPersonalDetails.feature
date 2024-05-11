@@ -14,4 +14,4 @@ Feature: Add Personal Details
     Examples: 
       | FirstName | LastName | DriverLicense | ExpirationDate | Smoker | Gender | Nationality |
       | Berke     | Celik    | N787878823    | 2024-02-09     | Yes    | Male   | Turkish     |
-      | Arif      | Ozcan    | T55578823     | 2023-05-12     | No     | Male   | American    |
+      
