@@ -108,7 +108,7 @@ public class PersonalDetailsPageElements {
 	@FindBy (id = "top-menu-trigger")
 	public WebElement moreDD;
 	
-	@FindBy (xpath = "top-menu-trigger")
+	@FindBy (xpath = "//a[@class='truncate pim_employees_profile_contact_details']")
 	public WebElement contactDetailsPage;
 	
 	public PersonalDetailsPageElements() {
