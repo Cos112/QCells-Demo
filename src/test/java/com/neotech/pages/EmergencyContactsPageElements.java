@@ -49,4 +49,5 @@ public class EmergencyContactsPageElements {
 	{
 		PageFactory.initElements(BaseClass.driver, this);
 	}
+	
 }

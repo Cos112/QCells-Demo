@@ -16,7 +16,11 @@ import io.cucumber.junit.CucumberOptions;
 
 
 
+<<<<<<< Updated upstream
 		tags = "@DisciplinaryPage", // Add your tag here to run your test ! "Eaample-----> @smoke"
+=======
+		tags = "@reportTo", // Add your tag here to run your test ! "Eaample-----> @smoke"
+>>>>>>> Stashed changes
 
 
 		plugin = {
