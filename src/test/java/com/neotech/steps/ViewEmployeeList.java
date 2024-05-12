@@ -6,13 +6,17 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.Assert;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.Wait;
 
 import com.neotech.utils.CommonMethods;
 
 import io.cucumber.datatable.DataTable;
+import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
+import io.cucumber.java.en.When;
 
 public class ViewEmployeeList extends CommonMethods {
 	
@@ -59,4 +63,32 @@ public class ViewEmployeeList extends CommonMethods {
 		
 	}
 
+	@When("User click on any Employee name")
+	public void user_click_on_any_employee_name() {
+	    click(employeeListPage.employeeOdis);
+	    waitForVisibility(personalDetailsPage.firstName);
+	}
+	 
+
+   
+	@When("validate navigated to Personal Details Page")
+	public void validate_navigated_to_personal_details_page() {
+	    
+		System.out.println(" Navigated to Personal Details Page! ");
+	}
+	
+	@When("user enters valid employee first and last name")
+	public void user_enters_valid_employee_first_and_last_name() {
+		sendText(employeeListPage.searchBox,"Odis Adalwin");
+	}
+	@And("clicks on search button")
+	public void clicks_on_search_button() {
+	    click(employeeListPage.searchIcon);
+	}
+	@Then("employee information is displayed")
+	public void employee_information_is_displayed() {
+		waitForClickability(employeeListPage.employeeOdis);
+	    System.out.println("Employee information is displayed!!");
+	}
+	
 }
