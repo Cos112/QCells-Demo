@@ -36,11 +36,16 @@ public class DashboardPageElements {
 	@FindBy(id = "logoutLink")
 	public WebElement logout;
 	
+
+	@FindBy(linkText = "Discipline")
+	public WebElement discipline;
+
 	@FindBy(id= "menu_discipline_defaultDisciplinaryView")
 	public WebElement discipline;
 	
 	@FindBy(linkText="Disciplinary Cases")
 	public WebElement disciplinaryCaselink;
+
 	
 	public DashboardPageElements()
 	{

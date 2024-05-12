@@ -10,6 +10,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.Wait;
 
+import com.neotech.pages.EmployeeListPageElements;
 import com.neotech.utils.CommonMethods;
 
 import io.cucumber.datatable.DataTable;
@@ -37,8 +38,12 @@ public class ViewEmployeeList extends CommonMethods {
 		String expectedRowNumber= "50";
 		
 		Assert.assertEquals(expectedRowNumber,
-	    		actualRowNumber );
+	    
+				actualRowNumber );
+		
+		wait(6);
 	}
+	
 	
 
 	@Then("I want to validate the items on the Employee List table's columns")
@@ -46,7 +51,36 @@ public class ViewEmployeeList extends CommonMethods {
 	    
 	    List<String> expectedList = dataTable.asList();
 	    List<String> actualList = new ArrayList<>();
-	    actualList.add("Employee Id");
+	    
+	    
+	    for (WebElement el : employeeListPage.columns)
+	    {
+	    	String element = el.getText();
+	    	
+	    	if(element.equals("Namearrow_upward"))
+	    	{
+	    		
+	    		element = "Name";
+	    		
+	    	}
+	    		
+	    	
+	  	actualList.add(element);
+	  	
+	    }
+	    
+	    System.out.println("Expected List " + expectedList);
+	   
+	    System.out.println("Actual List " + actualList);
+	    
+	    Assert.assertEquals(expectedList,
+	    		actualList );
+	}
+	    
+	
+	
+	    
+	    /*actualList.add("Employee Id");
 	    actualList.add("Name");
 	    actualList.add("Job Title");
 	    actualList.add("Employment Status");
@@ -67,7 +101,7 @@ public class ViewEmployeeList extends CommonMethods {
 	 }
 		
 	}
-
+*/
 	@When("User click on any Employee name")
 	public void user_click_on_any_employee_name() {
 	    click(employeeListPage.employeeOdis);
