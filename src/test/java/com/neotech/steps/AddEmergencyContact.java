@@ -38,16 +38,7 @@ public class AddEmergencyContact extends CommonMethods {
 	public void user_clicks_on_more_button_and_selects_emergency_contacts() {
 
 		waitForVisibility(personalDetailsPage.firstName);
-		click(personalDetailsPage.topMoreBtn);
-
-		for (WebElement el : personalDetailsPage.topNavMoreOptions) {
-			String elementValue = el.getText();
-			if (elementValue.equals("Emergency Contacts")) {
-				el.click();
-				break;
-			}
-
-		}
+		personalDetailsPage.selectMoreButtonOptions("Emergency Contacts");
 
 	}
 
@@ -160,7 +151,6 @@ public void name_relationship_and_phone_are_displayed_on_the_table(DataTable dat
 	
 	if(!flag) {
 		Assert.assertTrue("SAVE FAILED: Contact is NOT on the list", false);
-//		System.out.println("SAVE FAILED: Contact is NOT on the list");
 	}
 	
 	wait(3);

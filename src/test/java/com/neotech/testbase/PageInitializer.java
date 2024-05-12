@@ -8,6 +8,7 @@ import com.neotech.pages.EmergencyContactsPageElements;
 import com.neotech.pages.EmployeeListPageElements;
 import com.neotech.pages.LoginPageElements;
 import com.neotech.pages.PersonalDetailsPageElements;
+import com.neotech.pages.ReportToDetailsPageElements;
 
 public class PageInitializer extends BaseClass {
 	public static LoginPageElements loginPage;
@@ -19,7 +20,11 @@ public class PageInitializer extends BaseClass {
 	public static ContactDetailsPageElements contactDetailsPage;
 
 	public static EmergencyContactsPageElements emergencyContactsPage;
+<<<<<<< Updated upstream
 	public static DisciplinaryPageElements DisciplinaryPage;
+=======
+	public static ReportToDetailsPageElements reportToDetailsPage;
+>>>>>>> Stashed changes
 
 	
 	public static void initialize()
@@ -36,6 +41,7 @@ public class PageInitializer extends BaseClass {
 		 emergencyContactsPage = new EmergencyContactsPageElements();
 		 DisciplinaryPage = new DisciplinaryPageElements();
 		
+		 reportToDetailsPage = new ReportToDetailsPageElements();
 	}
 	
 	
