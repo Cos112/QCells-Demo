@@ -12,12 +12,14 @@ import io.cucumber.junit.CucumberOptions;
 
 
 
-		dryRun = false
-		, monochrome = false,
+		dryRun = false, monochrome = false,
 
 
 
-		tags = "@disciplinarycase", // Add your tag here to run your test ! "Eaample-----> @smoke"
+
+		tags = "@DisciplinaryPage", // Add your tag here to run your test ! "Example-----> @smoke"
+
+
 
 
 		plugin = {
