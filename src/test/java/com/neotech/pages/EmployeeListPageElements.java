@@ -17,6 +17,7 @@ public class EmployeeListPageElements {
 	@FindBy(id = "quick_search_icon")
 	public WebElement searchIcon;
 	
+
 	@FindBy(xpath="//table/tbody/tr")
 	public List<WebElement> rows;
 	
@@ -30,8 +31,14 @@ public class EmployeeListPageElements {
 	@FindBy(xpath = "//table[@id='employeeListTable']//td[contains(text(), 'Berke  Celik ')]" )
 	public WebElement searchforEmpName; //This WebElement specifically looking for Berke's Name
 	
-    @FindBy(xpath= "//*[@id=\"employeeListTable\"]/tbody/tr[2]/td[3]")
+
+   @FindBy(xpath= "//*[@id=\"employeeListTable\"]/tbody/tr[2]/td[3]")
     public WebElement employeeOdis;
+
+
+	@FindBy(xpath = "//table[@id='employeeListTable']//img")
+	public WebElement employeeImage;
+	
 	
 	public EmployeeListPageElements()
 	{

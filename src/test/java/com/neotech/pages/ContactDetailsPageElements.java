@@ -1,9 +1,6 @@
 package com.neotech.pages;
 
-import java.security.PublicKey;
 import java.util.List;
-
-import javax.xml.xpath.XPath;
 
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
