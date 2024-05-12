@@ -17,7 +17,7 @@ import io.cucumber.junit.CucumberOptions;
 
 
 
-		tags = "@emergencyContact", // Add your tag here to run your test ! "Eaample-----> @smoke"
+		tags = "@viewEmployeeList", // Add your tag here to run your test ! "Eaample-----> @smoke"
 
 
 		plugin = {
