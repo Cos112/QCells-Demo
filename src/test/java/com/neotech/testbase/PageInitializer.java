@@ -5,6 +5,7 @@ import com.neotech.pages.ContactDetailsPageElements;
 import com.neotech.pages.DashboardPageElements;
 import com.neotech.pages.EmployeeListPageElements;
 import com.neotech.pages.LoginPageElements;
+import com.neotech.pages.MembershipPageElements;
 import com.neotech.pages.PersonalDetailsPageElements;
 
 public class PageInitializer extends BaseClass {
@@ -14,6 +15,7 @@ public class PageInitializer extends BaseClass {
 	public static PersonalDetailsPageElements personalDetailsPage;
 	public static EmployeeListPageElements employeeListPage;
 	public static ContactDetailsPageElements contactDetailsPage;
+	public static MembershipPageElements membershipPage;
 	
 	public static void initialize()
 	{
@@ -24,7 +26,8 @@ public class PageInitializer extends BaseClass {
 		 personalDetailsPage = new PersonalDetailsPageElements();
 		 employeeListPage = new EmployeeListPageElements();
 		 contactDetailsPage = new ContactDetailsPageElements();
-		
+		 membershipPage = new MembershipPageElements();
+		 
 	}
 	
 	

@@ -97,9 +97,8 @@ public class PersonalDetailsPageElements {
 	
 	
 	
-	
-	
-	
+
+
 	
 	
 	
@@ -110,6 +109,10 @@ public class PersonalDetailsPageElements {
 	
 	@FindBy (xpath = "top-menu-trigger")
 	public WebElement contactDetailsPage;
+	
+	@FindBy (xpath = "//a[@class='truncate pim_employees_profile_memberships']")
+	public WebElement membershipsPage;
+	
 	
 	public PersonalDetailsPageElements() {
 		PageFactory.initElements(BaseClass.driver, this);
