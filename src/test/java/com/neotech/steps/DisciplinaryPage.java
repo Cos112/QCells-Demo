@@ -16,17 +16,22 @@ public class DisciplinaryPage extends CommonMethods{
 	}
 	@When("user clicks on filter icon")
 	public void user_clicks_on_filter_icon() {
-	    click(DisciplinaryPage.disciplinarySearchIcon);
+		switchToFrame("noncoreIframe");
+		waitForVisibility(DisciplinaryPage.disciplinarySearchIcon);
+		click(DisciplinaryPage.disciplinarySearchIcon);
 	}
 	@When("user searches for not existing employee")
 	public void user_searches_for_not_existing_employee() {
 	    sendText(DisciplinaryPage.DisciplinaryCaseSearchByName, "SpiderMan");
+	    takeScreenshot("spiderman");
 	    String expectedMessage = "Invalid";
 	    String actualMessage= DisciplinaryPage.DisciplinaryCaseSearchError.getText();
 	    Assert.assertEquals("Does NOT match!", expectedMessage, actualMessage);
+	    
 	}
 	@When("user searches for existing employee")
 	public void user_searches_for_existing_employee() {
+		wait(3);
 	    sendText(DisciplinaryPage.DisciplinaryCaseSearchByName, "Russel Hamilton");
 	    click(DisciplinaryPage.searchBtn);
 	}

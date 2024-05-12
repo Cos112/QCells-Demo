@@ -8,8 +8,11 @@ import com.neotech.testbase.BaseClass;
 
 public class DisciplinaryPageElements {
 
-	@FindBy(id="search_icon")
+	@FindBy(xpath = "//*[@id='searchModal']")
 	public WebElement disciplinarySearchIcon;
+	
+//	@FindBy(linkText = "ohrm_filter")
+//	public WebElement disciplinarySearchIcon;
 	
 	@FindBy(name = "DisciplinaryCaseSearch[empName][empName]" )
 	public WebElement DisciplinaryCaseSearchByName;
