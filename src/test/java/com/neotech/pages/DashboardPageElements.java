@@ -38,7 +38,7 @@ public class DashboardPageElements {
 	
 
 	@FindBy(linkText = "Discipline")
-	public WebElement discipline;
+	public WebElement Discipline;
 
 	@FindBy(id= "menu_discipline_defaultDisciplinaryView")
 	public WebElement discipline;
