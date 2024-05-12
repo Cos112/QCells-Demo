@@ -34,6 +34,7 @@ public class DisciplinaryPage extends CommonMethods{
 		wait(3);
 	    sendText(DisciplinaryPage.DisciplinaryCaseSearchByName, "Russel Hamilton");
 	    click(DisciplinaryPage.searchBtn);
+	    wait(2);
 	}
 
 }

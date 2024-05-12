@@ -20,11 +20,11 @@ public class PageInitializer extends BaseClass {
 	public static ContactDetailsPageElements contactDetailsPage;
 
 	public static EmergencyContactsPageElements emergencyContactsPage;
-<<<<<<< Updated upstream
+	
 	public static DisciplinaryPageElements DisciplinaryPage;
-=======
+
 	public static ReportToDetailsPageElements reportToDetailsPage;
->>>>>>> Stashed changes
+
 
 	
 	public static void initialize()
