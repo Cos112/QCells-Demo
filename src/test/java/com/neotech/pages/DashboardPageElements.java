@@ -36,7 +36,8 @@ public class DashboardPageElements {
 	@FindBy(id = "logoutLink")
 	public WebElement logout;
 	
-	
+	@FindBy(linkText = "Discipline")
+	public WebElement discipline;
 	
 	public DashboardPageElements()
 	{
