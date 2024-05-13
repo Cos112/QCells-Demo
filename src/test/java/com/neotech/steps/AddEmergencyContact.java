@@ -14,7 +14,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class AddEmergencyContact extends CommonMethods {
-
+//Done by Scott Seyrek
 	private static String employeeName = "Odis Adalwin";
 	public static String successToast = "Successfully Saved";
 	

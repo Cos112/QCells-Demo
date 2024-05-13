@@ -12,7 +12,8 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class AddMembershipPage extends CommonMethods {
-
+	//Done Osman Ergun
+	
 	@Given("user is logged in with valid credentials")
 	public void user_is_logged_in_with_valid_credentials() {
 	   sendText(loginPage.username, ConfigsReader.getProperty("username"));

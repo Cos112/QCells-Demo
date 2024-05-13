@@ -21,6 +21,8 @@ import io.cucumber.java.en.When;
 
 public class ViewEmployeeList extends CommonMethods {
 	
+	//Done by Oya Alsac and Berke Celik
+	
 	@Given("user navigates to employee list page")
 	public void user_navigates_to_employee_list_page() {
 		click(dashboardPage.PIM);

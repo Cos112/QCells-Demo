@@ -21,19 +21,11 @@ public class PageInitializer extends BaseClass {
 	public static AddEmployeePageElements addEmployeePage;
 	public static PersonalDetailsPageElements personalDetailsPage;
 	public static EmployeeListPageElements employeeListPage;
-
 	public static ContactDetailsPageElements contactDetailsPage;
-
 	public static MembershipPageElements membershipPage;
-
-
 	public static EmergencyContactsPageElements emergencyContactsPage;
-	
-
     public static DisciplinaryCasesPageElements disciplinarycasespage;
-
 	public static DisciplinaryPageElements DisciplinaryPage;
-
 	public static ReportToDetailsPageElements reportToDetailsPage;
 
 
@@ -48,19 +40,11 @@ public class PageInitializer extends BaseClass {
 		 addEmployeePage = new AddEmployeePageElements();
 		 personalDetailsPage = new PersonalDetailsPageElements();
 		 employeeListPage = new EmployeeListPageElements();
-
 		 contactDetailsPage = new ContactDetailsPageElements();
-
 		 membershipPage = new MembershipPageElements();
-		 
-
-
 		 emergencyContactsPage = new EmergencyContactsPageElements();
 		 DisciplinaryPage = new DisciplinaryPageElements();
-		
-
 		 disciplinarycasespage = new DisciplinaryCasesPageElements();
-
 		 reportToDetailsPage = new ReportToDetailsPageElements();
 
 
