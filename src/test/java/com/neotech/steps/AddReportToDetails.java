@@ -10,7 +10,8 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class AddReportToDetails extends CommonMethods{
-
+	//Done by Scott Seyrek
+	
 	@Given("user clicks on More button and selects Report-to on the Personal Details page")
 	public void user_clicks_on_more_button_and_selects_report_to_on_the_personal_details_page() {
 		

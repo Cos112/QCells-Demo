@@ -16,7 +16,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class AddContactDetailsPage extends CommonMethods {
-
+//Done by Kaan Kargi
 	@Given("user navigates to Employee List")
 	public void user_navigates_to_employee_list() {
 		click(dashboardPage.PIM);
