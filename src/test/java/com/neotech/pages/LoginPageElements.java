@@ -17,12 +17,18 @@ public class LoginPageElements extends CommonMethods{
 	@FindBy(xpath = "//button")
 	public WebElement loginBtn;
 	
+	@FindBy(id="txtUsername-error")
+	public WebElement emptyUsernameError;
+	
 	@FindBy(id="txtPassword-error")
 	public WebElement emptyPasswordError;
+	
 	
 	@FindBy(xpath="//div[@class='toast-message']")
 	public WebElement wrongCredentialsMessage;
 	
+	@FindBy(xpath="//*[@id='ohrm-small-logo\']")
+	public WebElement mainLogoDisply;
 
 	public LoginPageElements() {
 		PageFactory.initElements(driver, this);
