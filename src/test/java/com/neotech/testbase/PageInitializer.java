@@ -11,6 +11,7 @@ import com.neotech.pages.DisciplinaryPageElements;
 import com.neotech.pages.EmergencyContactsPageElements;
 import com.neotech.pages.EmployeeListPageElements;
 import com.neotech.pages.LoginPageElements;
+import com.neotech.pages.MembershipPageElements;
 import com.neotech.pages.PersonalDetailsPageElements;
 import com.neotech.pages.ReportToDetailsPageElements;
 
@@ -23,6 +24,9 @@ public class PageInitializer extends BaseClass {
 
 	public static ContactDetailsPageElements contactDetailsPage;
 
+	public static MembershipPageElements membershipPage;
+
+
 	public static EmergencyContactsPageElements emergencyContactsPage;
 	
 
@@ -31,6 +35,7 @@ public class PageInitializer extends BaseClass {
 	public static DisciplinaryPageElements DisciplinaryPage;
 
 	public static ReportToDetailsPageElements reportToDetailsPage;
+
 
 
 
@@ -46,6 +51,10 @@ public class PageInitializer extends BaseClass {
 
 		 contactDetailsPage = new ContactDetailsPageElements();
 
+		 membershipPage = new MembershipPageElements();
+		 
+
+
 		 emergencyContactsPage = new EmergencyContactsPageElements();
 		 DisciplinaryPage = new DisciplinaryPageElements();
 		
@@ -53,6 +62,7 @@ public class PageInitializer extends BaseClass {
 		 disciplinarycasespage = new DisciplinaryCasesPageElements();
 
 		 reportToDetailsPage = new ReportToDetailsPageElements();
+
 
 	}
 	
