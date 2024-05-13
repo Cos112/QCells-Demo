@@ -12,6 +12,8 @@ import io.cucumber.java.en.When;
 
 public class AddPersonalDetails extends CommonMethods {
 
+	//Done by Berke Celik and Arif Ozcan
+	
 	@Given("User navigates to employee list")
 	public void user_navigates_to_employee_list() {
 		click(dashboardPage.PIM);

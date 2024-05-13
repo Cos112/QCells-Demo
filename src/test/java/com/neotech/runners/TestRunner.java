@@ -12,12 +12,15 @@ import io.cucumber.junit.CucumberOptions;
 
 
 
-		dryRun = true
-		, monochrome = false,
+		dryRun = false, monochrome = false,
 
 
 
-		tags = "@emergencyContact", // Add your tag here to run your test ! "Eaample-----> @smoke"
+
+
+		tags = "@DisciplinaryPage", // Add your tag here to run your test ! "Example-----> @smoke"
+
+
 
 
 		plugin = {

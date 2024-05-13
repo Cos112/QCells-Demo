@@ -32,11 +32,13 @@ public class EmployeeListPageElements {
 	public WebElement searchforEmpName; //This WebElement specifically looking for Berke's Name
 	
 
+   @FindBy(xpath= "//*[@id=\"employeeListTable\"]/tbody/tr[2]/td[3]")
+    public WebElement employeeOdis;
+
 
 	@FindBy(xpath = "//table[@id='employeeListTable']//img")
 	public WebElement employeeImage;
 	
-
 	
 	public EmployeeListPageElements()
 	{

@@ -14,7 +14,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class AddEmergencyContact extends CommonMethods {
-
+//Done by Scott Seyrek
 	private static String employeeName = "Odis Adalwin";
 	public static String successToast = "Successfully Saved";
 	
@@ -26,6 +26,7 @@ public class AddEmergencyContact extends CommonMethods {
 		click(dashboardPage.employeeList);
 		wait(4);
 		sendText(employeeListPage.searchBox, employeeName);
+		wait(4);
 		click(employeeListPage.searchIcon);
 		wait(5);
 		waitForVisibility(employeeListPage.employeeImage);
@@ -37,16 +38,7 @@ public class AddEmergencyContact extends CommonMethods {
 	public void user_clicks_on_more_button_and_selects_emergency_contacts() {
 
 		waitForVisibility(personalDetailsPage.firstName);
-		click(personalDetailsPage.topMoreBtn);
-
-		for (WebElement el : personalDetailsPage.topNavMoreOptions) {
-			String elementValue = el.getText();
-			if (elementValue.equals("Emergency Contacts")) {
-				el.click();
-				break;
-			}
-
-		}
+		personalDetailsPage.selectMoreButtonOptions("Emergency Contacts");
 
 	}
 
@@ -79,6 +71,7 @@ public class AddEmergencyContact extends CommonMethods {
 	@When("and user enters {string}, {string}, and {string} in the fields")
 	public void and_user_enters_and_in_the_fields(String contactName, String contactRel, String contactPhone) {
 
+		
 		sendText(emergencyContactsPage.nameField, contactName);
 		sendText(emergencyContactsPage.relationshipField, contactRel);
 		sendText(emergencyContactsPage.mobilePhoneField, contactPhone);
@@ -111,19 +104,24 @@ public class AddEmergencyContact extends CommonMethods {
 	}
 	
 
-@When("and user enters Name, Relationship, and Phone in the fields")
-public void and_user_enters_name_relationship_and_phone_in_the_fields(DataTable dataTable) {
+
+	@When("user clicks + add button and user enters Name, Relationship, and Phone in the fields")
+	public void user_clicks_add_button_and_user_enters_name_relationship_and_phone_in_the_fields(DataTable dataTable) {
  
 	List<Map<String, String>> listOfMaps = dataTable.asMaps();
 	for (Map<String, String> map: listOfMaps) {
 		
+
+		waitForVisibility(emergencyContactsPage.emergencyContactsTable);
+		click(emergencyContactsPage.plusAddBtn);
+		wait(1);
 		sendText(emergencyContactsPage.nameField, map.get("Name"));
 		sendText(emergencyContactsPage.relationshipField, map.get("Relationship"));
 		sendText(emergencyContactsPage.mobilePhoneField, map.get("Phone"));
 		wait(2);
 		click(emergencyContactsPage.saveButton);
 		
-		wait(2);
+		wait(3);
 		
 	}
 	
@@ -146,13 +144,13 @@ public void name_relationship_and_phone_are_displayed_on_the_table(DataTable dat
 				&& actualRowInfo.contains(map.get("Phone"))) {
 
 			System.out.println("SAVE SUCCESS: Contact Added Successfully");
-			takeScreenshot("ContactAdded");
 			flag = true;
+			break;
 		}
 	}
 	
 	if(!flag) {
-		System.out.println("SAVE FAILED: Contact is NOT on the list");
+		Assert.assertTrue("SAVE FAILED: Contact is NOT on the list", false);
 	}
 	
 	wait(3);
