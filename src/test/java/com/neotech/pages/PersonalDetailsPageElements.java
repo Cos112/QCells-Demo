@@ -7,8 +7,9 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 import com.neotech.testbase.BaseClass;
+import com.neotech.utils.CommonMethods;
 
-public class PersonalDetailsPageElements {
+public class PersonalDetailsPageElements extends CommonMethods{
 
 
 	
@@ -67,6 +68,35 @@ public class PersonalDetailsPageElements {
 	
 	@FindBy (xpath ="//form[@id='pimPersonalDetailsForm']//button[@type='submit']")
 	public WebElement detailsSaveBtn;
+	
+	//////
+	
+	@FindBy(id = "top-menu-trigger")
+	public WebElement topMoreBtn;
+	
+	@FindBy(xpath = "//li[@class='pim-tab-more-link']//span[2]")
+	public List<WebElement> topNavMoreOptions;
+	
+	/////For use in HRM Webpage - Top 'More' Button Navigation
+	
+	public void selectMoreButtonOptions(String optionName) {
+		
+		click(topMoreBtn);
+		wait(2);
+		for (WebElement el : topNavMoreOptions) {
+			String elementValue = el.getText();
+			if (elementValue.equals(optionName)) {
+				el.click();
+				break;
+			}
+
+		}
+		
+		wait(2);
+	}
+	
+	
+	
 
 	
 	
@@ -107,7 +137,7 @@ public class PersonalDetailsPageElements {
 	@FindBy (id = "top-menu-trigger")
 	public WebElement moreDD;
 	
-	@FindBy (xpath = "top-menu-trigger")
+	@FindBy (xpath = "//a[@class='truncate pim_employees_profile_contact_details']")
 	public WebElement contactDetailsPage;
 	
 	@FindBy (xpath = "//a[@class='truncate pim_employees_profile_memberships']")
