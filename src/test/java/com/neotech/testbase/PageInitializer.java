@@ -13,6 +13,7 @@ import com.neotech.pages.EmployeeListPageElements;
 import com.neotech.pages.LoginPageElements;
 import com.neotech.pages.PersonalDetailsPageElements;
 import com.neotech.pages.ReportToDetailsPageElements;
+import com.neotech.pages.SocialMediaPage;
 
 public class PageInitializer extends BaseClass {
 	public static LoginPageElements loginPage;
@@ -32,7 +33,7 @@ public class PageInitializer extends BaseClass {
 
 	public static ReportToDetailsPageElements reportToDetailsPage;
 
-
+	public static SocialMediaPage socialMediaPage;
 
 	
 	public static void initialize()
@@ -53,7 +54,7 @@ public class PageInitializer extends BaseClass {
 		 disciplinarycasespage = new DisciplinaryCasesPageElements();
 
 		 reportToDetailsPage = new ReportToDetailsPageElements();
-
+		 socialMediaPage = new SocialMediaPage();
 	}
 	
 	
