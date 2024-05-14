@@ -143,6 +143,9 @@ public class PersonalDetailsPageElements extends CommonMethods{
 	@FindBy (xpath = "//a[@class='truncate pim_employees_profile_memberships']")
 	public WebElement membershipsPage;
 	
+
+	@FindBy(xpath = "//*[@id='socialMediaDiv']/div[1]/a/i")
+	public WebElement membershipsIcon;
 	
 	public PersonalDetailsPageElements() {
 		PageFactory.initElements(BaseClass.driver, this);

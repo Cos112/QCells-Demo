@@ -18,7 +18,7 @@ import io.cucumber.junit.CucumberOptions;
 
 
 
-		tags = "@DisciplinaryPage", // Add your tag here to run your test ! "Example-----> @smoke"
+		tags = "@Berke", // Add your tag here to run your test ! "Example-----> @smoke"
 
 
 
