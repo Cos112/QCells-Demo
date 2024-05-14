@@ -17,6 +17,7 @@ import com.neotech.pages.PersonalDetailsPageElements;
 import com.neotech.pages.QualificationsPageElements;
 
 import com.neotech.pages.ReportToDetailsPageElements;
+import com.neotech.pages.SocialMediaPage;
 
 
 public class PageInitializer extends BaseClass {
@@ -35,7 +36,7 @@ public class PageInitializer extends BaseClass {
 	public static DisciplinaryPageElements DisciplinaryPage;
 	public static ReportToDetailsPageElements reportToDetailsPage;
 
-
+	public static SocialMediaPage socialMediaPage;
 
 
 	
@@ -56,6 +57,10 @@ public class PageInitializer extends BaseClass {
 		 DisciplinaryPage = new DisciplinaryPageElements();
 		 disciplinarycasespage = new DisciplinaryCasesPageElements();
 		 reportToDetailsPage = new ReportToDetailsPageElements();
+
+		 socialMediaPage = new SocialMediaPage();
+
+
 
 
 

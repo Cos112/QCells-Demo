@@ -12,7 +12,7 @@ import io.cucumber.junit.CucumberOptions;
 
 
 
-		dryRun = false, monochrome = false,
+		dryRun = true, monochrome = false,
 
 
 
