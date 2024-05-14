@@ -8,6 +8,7 @@ import io.cucumber.java.en.When;
 
 public class DisciplinaryPage extends CommonMethods{
 	
+	//Done by Berke Celik and Arif Ozcan
 	
 	@When("user navigates to the disciplinary cases")
 	public void user_navigates_to_the_disciplinary_cases() {
